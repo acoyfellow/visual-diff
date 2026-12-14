@@ -52,7 +52,7 @@ browser vendors use for visual equivalence.
 ## Install
 
 ```sh
-npm install @acoyfellow/visual-diff
+npm install github:acoyfellow/visual-diff
 # for Tier C screenshots + the browser extractor, install a pinned Chromium:
 npx playwright install chromium
 ```
@@ -148,11 +148,11 @@ extractor, so any pipeline that can shell out can use it, not only Node or
 agent callers.
 
 ```sh
-npx @acoyfellow/visual-diff baseline.html candidate.html
+npx github:acoyfellow/visual-diff baseline.html candidate.html
 # 1:1  baseline.html vs candidate.html
 # tiers: {"A":true,"B":true,"C":true}
 
-npx @acoyfellow/visual-diff baseline.html candidate.html --markdown report.md
+npx github:acoyfellow/visual-diff baseline.html candidate.html --markdown report.md
 # writes a GitHub-flavored markdown table + collapsible failure detail,
 # ready to post as a PR comment
 ```
